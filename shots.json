@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=7" },
+  { "name": "2-start.jpg", "query": "?shot=start&seed=7" },
+  { "name": "3-deep-garden.jpg", "query": "?shot=deep&seed=7" },
+  { "name": "4-moon-gate.jpg", "query": "?shot=won&seed=7" }
+]
